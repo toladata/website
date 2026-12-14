@@ -1,3 +1,3 @@
-# TolaGrants website
+# TolaGrants website alias
 
-[View the site](https://toladata.github.io/website/). Open index.html to preview locally. GitHub Pages publishes the main branch from the repository root. All demo figures are illustrative.
+This address forwards to [TolaGrants](https://toladata-ce.github.io/). Update the [primary website repository](https://github.com/toladata-ce/toladata-ce.github.io) for future changes.
